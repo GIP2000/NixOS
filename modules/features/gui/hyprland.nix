@@ -347,6 +347,18 @@
                                         (exec "playerctl previous")
                                     ];
                                 }
+                                {
+                                    _args = [
+                                        "XF86AudioForward"
+                                        (exec "playerctl position 10+")
+                                    ];
+                                }
+                                {
+                                    _args = [
+                                        "XF86AudioRewind"
+                                        (exec "playerctl position 10-")
+                                    ];
+                                }
 
                                 #  Screenshots
                                 {
