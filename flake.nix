@@ -4,9 +4,9 @@
     inputs = {
         nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
         nixpkgs-small.url = "github:NixOS/nixpkgs/nixos-unstable-small";
-        nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
+        nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-25.11";
         nix-darwin = {
-            url = "github:nix-darwin/nix-darwin/nix-darwin-26.05";
+            url = "github:nix-darwin/nix-darwin/nix-darwin-25.11";
             inputs.nixpkgs.follows = "nixpkgs-stable";
         };
         flake-parts.url = "github:hercules-ci/flake-parts";
@@ -24,7 +24,7 @@
         };
 
         home-manager-stable = {
-            url = "github:nix-community/home-manager/release-26.05";
+            url = "github:nix-community/home-manager/release-25.11";
             inputs.nixpkgs.follows = "nixpkgs-stable";
         };
 
