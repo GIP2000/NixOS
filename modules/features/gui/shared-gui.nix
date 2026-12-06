@@ -22,7 +22,7 @@
         let
 
             bluebubbles =
-                (import inputs.nixpkgs-bluebubbles {
+                (import inputs.nixpkgs-small {
                     system = pkgs.stdenv.hostPlatform.system;
                     config.allowUnfree = pkgs.config.allowUnfree;
                 }).bluebubbles;

@@ -13,7 +13,6 @@
         import-tree.url = "github:denful/import-tree";
 
         # remove when my pr is merged in https://github.com/NixOS/nixpkgs/pull/590129
-        nixpkgs-bluebubbles.url = "github:GIP2000/nixpkgs/bluebubbles-udpate-ffmpeg-kit-hash";
         bluebubbles-server = {
             url = "path:./flakes/bluebubbles-server";
             inputs.nixpkgs.follows = "nixpkgs-stable";

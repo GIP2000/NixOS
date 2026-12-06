@@ -268,22 +268,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-bluebubbles": {
-      "locked": {
-        "lastModified": 1796325632,
-        "narHash": "sha256-CvqfE7v6XqgPAqMC5iNsJ+AWir+m8XdCXsdBYA4NLV4=",
-        "owner": "GIP2000",
-        "repo": "nixpkgs",
-        "rev": "caa3070a1e170deb9c99a8cf98679157797748a8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "GIP2000",
-        "ref": "bluebubbles-udpate-ffmpeg-kit-hash",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs-lib": {
       "locked": {
         "lastModified": 1795928076,
@@ -301,11 +285,11 @@
     },
     "nixpkgs-small": {
       "locked": {
-        "lastModified": 1796497244,
-        "narHash": "sha256-GaA1T3133ba67LHkcnSEELOVLJjlrnKm3ZtBelxnkEw=",
+        "lastModified": 1796525482,
+        "narHash": "sha256-tBU01U4strQiZdyREKbHyNpVVuzfDZ3+eaUkja+A3mI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d9de78928f73d383d88bf4a88ed919277fad33fb",
+        "rev": "e155c0251757310b6e327168e99feb40543989e1",
         "type": "github"
       },
       "original": {
@@ -396,7 +380,6 @@
         "nix-darwin": "nix-darwin",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-bluebubbles": "nixpkgs-bluebubbles",
         "nixpkgs-small": "nixpkgs-small",
         "nixpkgs-stable": "nixpkgs-stable",
         "noctalia": "noctalia",
