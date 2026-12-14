@@ -350,13 +350,13 @@
                                 {
                                     _args = [
                                         "XF86AudioForward"
-                                        (exec "playerctl position 10+")
+                                        (exec "playerctl next")
                                     ];
                                 }
                                 {
                                     _args = [
                                         "XF86AudioRewind"
-                                        (exec "playerctl position 10-")
+                                        (exec "playerctl previous")
                                     ];
                                 }
 

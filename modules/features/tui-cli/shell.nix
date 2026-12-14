@@ -169,6 +169,7 @@ in
                     ts = "tmux-sessionizer";
                 };
                 initContent = ''
+                    KEYTIMEOUT=5
                     [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
                                 export DIRENV_LOG_FORMAT="%s"
                                 export DIRENV_CONFIG="$HOME/.config/direnv"
@@ -189,6 +190,9 @@ in
 
                     set -g history-limit 10000
                     setw -g mouse on
+
+                    # Make set-buffer (including right-click Copy Link) write to the terminal clipboard too.
+                    set -s command-alias[set-buffer] 'set-buffer=set-buffer -w'
 
                     set-window-option -g mode-keys vi
 

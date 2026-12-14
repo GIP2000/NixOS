@@ -20,7 +20,6 @@
         boot.loader.systemd-boot.enable = true;
         boot.loader.efi.canTouchEfiVariables = true;
         boot.kernelPackages = pkgs.linuxPackages_latest;
-        services.tailscale.enable = true;
         services.fwupd.enable = true;
         system.stateVersion = "25.11";
 
