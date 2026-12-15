@@ -11,6 +11,7 @@
             gaming
             nvidia
             nixos-li
+            tailscale-client
         ];
     };
     flake.modules.nixos.nixos-li = { pkgs, ... }: {

@@ -13,7 +13,6 @@
     flake.modules.homeManager.tailscale-client =
         {
             pkgs,
-            lib,
             ...
         }:
         {
@@ -24,7 +23,13 @@
                 ];
                 settings = {
                     plugins.enabled = [ "davemhammer/tailscale" ];
-                    bar.default.end = lib.mkAfter [ "davemhammer/tailscale:status" ];
+                    widget.tailscale = {
+                        type = "davemhammer/tailscale:status";
+                        show_counts = false;
+                    };
+                    plugin_settings."davemhammer/tailscale" = {
+                        notify_on_peer_change = false;
+                    };
                 };
             };
         };

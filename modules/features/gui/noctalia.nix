@@ -23,6 +23,7 @@
     };
     flake.modules.homeManager.noctalia =
         {
+            config,
             pkgs,
             lib,
             hl ? null,
@@ -30,6 +31,9 @@
         }:
         let
             wallpaper = shared.wallpaper pkgs;
+            tailscaleEnabled = lib.elem "davemhammer/tailscale" (
+                config.programs.noctalia.settings.plugins.enabled or [ ]
+            );
 
         in
         {
@@ -56,12 +60,14 @@
                             end = [
                                 "media"
                                 "clipboard"
+                            ]
+                            ++ lib.optional tailscaleEnabled "tailscale"
+                            ++ [
                                 "network"
                                 "bluetooth"
                                 "volume"
                                 "brightness"
                                 "battery"
-                                "control-center"
                                 "session"
                             ];
                             start = [ "workspaces" ];

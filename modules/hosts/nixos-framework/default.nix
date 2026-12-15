@@ -12,6 +12,7 @@
             laptop
             battery
             nixos-framework
+            tailscale-client
         ];
     };
     flake.modules.nixos.nixos-framework = { pkgs, ... }: {
