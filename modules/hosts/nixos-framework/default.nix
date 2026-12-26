@@ -13,6 +13,7 @@
             battery
             nixos-framework
             tailscale-client
+            oom
         ];
     };
     flake.modules.nixos.nixos-framework = { pkgs, ... }: {

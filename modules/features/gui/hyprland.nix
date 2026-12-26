@@ -4,12 +4,18 @@
     ...
 }:
 {
-    flake.modules.nixos.hyprland = {
+    flake.modules.nixos.hyprland = { lib, config, ... }: {
         programs.hyprland = {
             enable = true;
             xwayland.enable = true;
             withUWSM = false;
         };
+
+        services.earlyoom.extraArgs = lib.mkIf config.services.earlyoom.enable [
+            "--avoid"
+            "^(Hyprland|\\.Hyprland-wrapp)$"
+        ];
+
         home-manager.sharedModules = [ m.homeManager.hyprland ];
     };
 

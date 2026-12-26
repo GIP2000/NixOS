@@ -127,6 +127,10 @@ in
                         condition = "gitdir:~/Documents/dev/sante/";
                         contents.user.email = "gregory.presser@santehq.com";
                     }
+                    {
+                        condition = "gitdir:~/Documents/dev/sante-ai/";
+                        contents.user.email = "gregory.presser@santehq.com";
+                    }
                 ];
                 settings = {
                     core.editor = "vim";
