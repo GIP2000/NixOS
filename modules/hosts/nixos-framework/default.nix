@@ -31,11 +31,27 @@
             minecraft-client
             work
             agents
+            rex-server
         ];
 
     };
     flake.modules.homeManager.nixos-framework = { lib, ... }: {
         programs.ghostty.settings.font-size = lib.mkForce 13;
+
+        programs.ssh.settings = {
+            "github.com" = {
+                HostName = "github.com";
+                User = "git";
+                IdentityFile = "~/.ssh/id_ed25519";
+                IdentitiesOnly = true;
+            };
+            "github.com-sante" = {
+                HostName = "github.com";
+                User = "git";
+                IdentityFile = "~/.ssh/id_ed25519_sante";
+                IdentitiesOnly = true;
+            };
+        };
     };
 
 }

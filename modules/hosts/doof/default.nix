@@ -8,6 +8,7 @@
             tui-cli
             server
             doof
+            rex-server
         ];
     };
     flake.modules.nixos.doof = { pkgs, ... }: {

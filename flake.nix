@@ -11,6 +11,7 @@
         };
         flake-parts.url = "github:hercules-ci/flake-parts";
         import-tree.url = "github:denful/import-tree";
+        rex.url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
 
         # remove when my pr is merged in https://github.com/NixOS/nixpkgs/pull/590129
         bluebubbles-server = {

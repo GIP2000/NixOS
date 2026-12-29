@@ -116,6 +116,20 @@ in
             })
         ];
         programs = {
+            ssh.settings = {
+                "github.com" = {
+                    HostName = "github.com";
+                    User = "git";
+                    IdentityFile = "~/.ssh/id_ed25519";
+                    IdentitiesOnly = true;
+                };
+                "github.com-sante" = {
+                    HostName = "github.com";
+                    User = "git";
+                    IdentityFile = "~/.ssh/id_ed25519_sante";
+                    IdentitiesOnly = true;
+                };
+            };
             git = {
                 enable = true;
                 includes = [
