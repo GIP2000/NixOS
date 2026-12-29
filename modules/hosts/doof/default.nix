@@ -8,7 +8,6 @@
             tui-cli
             server
             doof
-            rex-server
         ];
     };
     flake.modules.nixos.doof = { pkgs, ... }: {
@@ -40,6 +39,7 @@
 
         system.stateVersion = "26.05";
         home-manager.users.gip.home.stateVersion = "26.05";
+        home-manager.sharedModules = [ m.homeManager.rex-server ];
 
     };
 }

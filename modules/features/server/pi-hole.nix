@@ -47,6 +47,7 @@
 
         services.pihole-web = {
             enable = true;
+            hostName = "tail.doof.home.arpa";
             ports = [ 8081 ];
         };
 
